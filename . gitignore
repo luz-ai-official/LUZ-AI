@@ -1,0 +1,10 @@
+.env
+*.db
+__pycache__/
+.venv/
+app/build/
+app/android/
+app/.dart_tool/
+*.jks
+*.keystore
+key.properties
